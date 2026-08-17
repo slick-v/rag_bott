@@ -1,0 +1,37 @@
+# --- API server ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20        # file uploads
+pydantic-settings==2.7.1
+
+# --- LangChain core ---
+langchain==0.3.14
+langchain-core==0.3.29
+langchain-community==0.3.14
+langchain-text-splitters==0.3.5
+
+# --- LLM: Groq ---
+langchain-groq==0.2.3
+groq==0.15.0
+
+# --- Embeddings: local HuggingFace (Groq has no embeddings API) ---
+langchain-huggingface>=0.1.2
+sentence-transformers>=3.3.1
+
+# --- Vector store: Chroma locally, Qdrant for cloud ---
+langchain-chroma>=0.2.0
+chromadb>=0.6.3
+langchain-qdrant==0.2.0         # used only after you deploy
+qdrant-client==1.12.2
+
+# --- Document loaders ---
+pypdf>=5.1.0                    # PDFs
+docx2txt>=0.8                   # .docx
+beautifulsoup4>=4.12.3          # web pages
+lxml>=5.3.0
+pandas>=2.2.3                   # CSV / structured data
+tiktoken>=0.8.0                 # token-aware chunking
+
+# --- Misc ---
+python-dotenv==1.0.1
+httpx==0.28.1
